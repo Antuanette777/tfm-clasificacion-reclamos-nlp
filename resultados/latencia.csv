@@ -1,0 +1,7 @@
+modelo,lote,ms_por_reclamo,hilos_torch,incluye
+Naive Bayes,1,2.3032943266662187,no aplica,preprocesamiento + vectorización/tokenización + predicción
+Naive Bayes,16,0.5004059999919264,no aplica,preprocesamiento + vectorización/tokenización + predicción
+SVM lineal,1,1.1787477899997612,no aplica,preprocesamiento + vectorización/tokenización + predicción
+SVM lineal,16,0.4233959866663402,no aplica,preprocesamiento + vectorización/tokenización + predicción
+RoBERTa-base,1,181.0303421133358,8,preprocesamiento + vectorización/tokenización + predicción
+RoBERTa-base,16,141.6281243766692,8,preprocesamiento + vectorización/tokenización + predicción

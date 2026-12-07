@@ -1,0 +1,9 @@
+label,registros,unicos,pct_duplicados
+credit_reporting,2311447,1105322,52.2
+money_transfer,103887,75533,27.3
+debt_collection,296531,239101,19.4
+credit_card,174601,160865,7.9
+bank_account,148119,143364,3.2
+consumer_loan,64427,63934,0.8
+student_loan,33853,33568,0.8
+mortgage,77846,77693,0.2

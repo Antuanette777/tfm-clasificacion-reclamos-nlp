@@ -1,6 +1,10 @@
 {
   "python": "3.13.16",
-  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "sklearn": "1.6.1",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.0",
+  "gpu": "Tesla T4",
+  "cpus": 8,
   "config": {
     "DATA_PATH": null,
     "START_YEAR": 2020,
@@ -26,6 +30,8 @@
     "WARMUP": 0.06,
     "WEIGHT_DECAY": 0.01,
     "NB_ALPHAS": [
+      0.001,
+      0.003,
       0.01,
       0.1,
       0.3,
@@ -50,22 +56,7 @@
     "CPU_LATENCY_N": 300,
     "RUN_TEMPORAL": true,
     "SKIP_TRANSFORMER": false,
-    "OUT_DIR": "resultados"
+    "OUT_DIR": "/content/drive/MyDrive/TFM_controles"
   },
-  "lemmatization": true,
-  "sklearn": "1.6.1",
-  "torch": "2.14.1+cu130",
-  "transformers": "5.22.1",
-  "gpu": "Tesla T4",
-  "n_total": 60000,
-  "clases": [
-    "bank_account",
-    "consumer_loan",
-    "credit_card",
-    "credit_reporting",
-    "debt_collection",
-    "money_transfer",
-    "mortgage",
-    "student_loan"
-  ]
+  "n_boot": 10000
 }

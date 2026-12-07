@@ -1,0 +1,25 @@
+modelo,real,predicha,n,pct_de_la_clase
+Naive Bayes,credit_reporting,debt_collection,506,7.2368421052631575
+Naive Bayes,credit_reporting,credit_card,295,4.219107551487414
+Naive Bayes,debt_collection,credit_reporting,212,14.171122994652407
+Naive Bayes,money_transfer,bank_account,179,38.32976445396146
+Naive Bayes,credit_reporting,consumer_loan,173,2.4742562929061784
+Naive Bayes,credit_reporting,mortgage,111,1.587528604118993
+Naive Bayes,credit_card,bank_account,106,10.40235525024534
+Naive Bayes,debt_collection,credit_card,91,6.0828877005347595
+RoBERTa-base,credit_reporting,debt_collection,619,8.852974828375286
+RoBERTa-base,credit_reporting,credit_card,184,2.6315789473684212
+RoBERTa-base,credit_reporting,consumer_loan,176,2.517162471395881
+RoBERTa-base,debt_collection,credit_reporting,151,10.093582887700535
+RoBERTa-base,money_transfer,bank_account,90,19.271948608137045
+RoBERTa-base,credit_card,bank_account,81,7.948969578017665
+RoBERTa-base,credit_reporting,student_loan,71,1.015446224256293
+RoBERTa-base,bank_account,money_transfer,65,6.944444444444445
+SVM lineal,credit_reporting,debt_collection,337,4.8197940503432495
+SVM lineal,debt_collection,credit_reporting,259,17.31283422459893
+SVM lineal,credit_reporting,credit_card,120,1.7162471395881007
+SVM lineal,credit_reporting,consumer_loan,103,1.473112128146453
+SVM lineal,money_transfer,bank_account,101,21.62740899357602
+SVM lineal,credit_card,bank_account,81,7.948969578017665
+SVM lineal,credit_card,credit_reporting,71,6.967615309126595
+SVM lineal,bank_account,money_transfer,61,6.517094017094017

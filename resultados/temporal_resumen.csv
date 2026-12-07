@@ -1,0 +1,6 @@
+,accuracy,accuracy,f1_macro,f1_macro,f1_macro_reponderada,f1_macro_reponderada
+,mean,std,mean,std,mean,std
+modelo,,,,,,
+Naive Bayes,0.7987,0.0006,0.6968,0.007,0.7105,0.0087
+RoBERTa-base,0.8323,0.0004,0.7711,0.0006,0.771,0.0014
+SVM lineal,0.8434,0.0023,0.7687,0.006,0.7706,0.0058
